@@ -1,0 +1,9 @@
+services:
+  edge-ai:
+    build: .
+    container_name: ps06-edge-ai
+    ports:
+      - "8001:8001"
+    environment:
+      - EDGE_AI_API_KEY=${EDGE_AI_API_KEY:-}
+    restart: unless-stopped

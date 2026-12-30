@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "A pitch-black celestial AI Company Operating System for startups, entrepreneurs, and industry-level leaders—featuring AI CEO & COO leadership, nine specialized AI agents, wired execution pipelines, starlit analytics, an executive briefing room, and an AI-powered Industry Security shield for detecting fake and malicious data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
